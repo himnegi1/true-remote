@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T21:43:22Z",
+  "generated": "2026-12-03T02:50:06Z",
   "skills": [
     "golang",
     "c++"
@@ -19,6 +19,18 @@
       "posted": "2026-11-27"
     },
     {
+      "title": "Golang System Software Engineer - Containers / Virtualisation",
+      "company": "Canonical",
+      "location": "EMEA,  LATAM,  Canada,  USA",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/158296-golang-system-software-engineer-containers-virtualisation",
+      "reason": "",
+      "tags": null,
+      "posted": "2026-12-02"
+    },
+    {
       "title": "Golang Software Engineer, Commercial Systems",
       "company": "Canonical",
       "location": "EMEA",
@@ -29,18 +41,6 @@
       "reason": "",
       "tags": null,
       "posted": "2026-11-30"
-    },
-    {
-      "title": "Linux Platform Integration - Ubuntu Systems Senior Engineer",
-      "company": "Canonical",
-      "location": "Anywhere",
-      "jobType": "Full-time",
-      "salary": "",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/149574-linux-platform-integration-ubuntu-systems-senior-engineer",
-      "reason": "",
-      "tags": null,
-      "posted": "2026-11-25"
     },
     {
       "title": "Storage Platform Engineer",
