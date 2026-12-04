@@ -1,23 +1,11 @@
 {
-  "generated": "2026-12-03T02:50:06Z",
+  "generated": "2026-12-04T04:39:16Z",
   "skills": [
     "golang",
     "c++"
   ],
   "count": 5,
   "jobs": [
-    {
-      "title": "Software Engineer - Backend",
-      "company": "Sardine",
-      "location": "Asia",
-      "jobType": "",
-      "salary": "$3000k–$5000k",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-software-engineer-backend-sardine-1138211",
-      "reason": "",
-      "tags": null,
-      "posted": "2026-11-27"
-    },
     {
       "title": "Golang System Software Engineer - Containers / Virtualisation",
       "company": "Canonical",
@@ -41,6 +29,20 @@
       "reason": "",
       "tags": null,
       "posted": "2026-11-30"
+    },
+    {
+      "title": "Staff Software Engineer, Autonomy",
+      "company": "Swarmaero",
+      "location": "Remote",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-staff-software-engineer-autonomy-480197",
+      "reason": "",
+      "tags": [
+        "Legion"
+      ],
+      "posted": "2026-12-03"
     },
     {
       "title": "Storage Platform Engineer",
