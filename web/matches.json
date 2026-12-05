@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T04:39:16Z",
+  "generated": "2026-12-05T12:22:04Z",
   "skills": [
     "golang",
     "c++"
@@ -7,42 +7,28 @@
   "count": 5,
   "jobs": [
     {
-      "title": "Golang System Software Engineer - Containers / Virtualisation",
+      "title": "Engineering Manager - Public Cloud, Python, Golang",
       "company": "Canonical",
       "location": "EMEA,  LATAM,  Canada,  USA",
       "jobType": "Full-time",
       "salary": "",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/158296-golang-system-software-engineer-containers-virtualisation",
+      "url": "https://jobicy.com/jobs/149985-engineering-manager-public-cloud-python-golang",
       "reason": "",
       "tags": null,
-      "posted": "2026-12-02"
+      "posted": "2026-12-05"
     },
     {
-      "title": "Golang Software Engineer, Commercial Systems",
+      "title": "Golang Engineering Manager, Commercial Systems",
       "company": "Canonical",
       "location": "EMEA",
       "jobType": "Full-time",
       "salary": "",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/157772-golang-software-engineer-commercial-systems",
+      "url": "https://jobicy.com/jobs/149984-golang-engineering-manager-commercial-systems",
       "reason": "",
       "tags": null,
-      "posted": "2026-11-30"
-    },
-    {
-      "title": "Staff Software Engineer, Autonomy",
-      "company": "Swarmaero",
-      "location": "Remote",
-      "jobType": "Full-time",
-      "salary": "",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/swarmaero/remote-staff-software-engineer-autonomy-480197",
-      "reason": "",
-      "tags": [
-        "Legion"
-      ],
-      "posted": "2026-12-03"
+      "posted": "2026-12-05"
     },
     {
       "title": "Storage Platform Engineer",
@@ -67,6 +53,20 @@
       "reason": "",
       "tags": null,
       "posted": "2026-11-30"
+    },
+    {
+      "title": "Software Engineer - Backend",
+      "company": "Sardine",
+      "location": "India",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704/application",
+      "reason": "",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-24"
     }
   ]
 }
