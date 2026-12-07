@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-06T12:18:54Z",
+  "generated": "2026-12-07T13:57:12Z",
   "skills": [
     "golang",
     "c++"
@@ -7,28 +7,28 @@
   "count": 5,
   "jobs": [
     {
-      "title": "Engineering Manager - Public Cloud, Python, Golang",
-      "company": "Canonical",
-      "location": "EMEA,  LATAM,  Canada,  USA",
-      "jobType": "Full-time",
-      "salary": "",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/149985-engineering-manager-public-cloud-python-golang",
-      "reason": "",
-      "tags": null,
-      "posted": "2026-12-05"
-    },
-    {
-      "title": "Golang Engineering Manager, Commercial Systems",
+      "title": "Senior Juju Software Engineer (Go)",
       "company": "Canonical",
       "location": "EMEA",
       "jobType": "Full-time",
       "salary": "",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/149984-golang-engineering-manager-commercial-systems",
+      "url": "https://jobicy.com/jobs/159443-senior-juju-software-engineer-go",
       "reason": "",
       "tags": null,
-      "posted": "2026-12-05"
+      "posted": "2026-12-07"
+    },
+    {
+      "title": "C, Golang Software Engineer working on dqlite, a Raft extension for SQLite",
+      "company": "Canonical",
+      "location": "EMEA",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/150128-c-golang-software-engineer-working-on-dqlite-a-raft-extension-for-sqlite",
+      "reason": "",
+      "tags": null,
+      "posted": "2026-12-07"
     },
     {
       "title": "Storage Platform Engineer",
