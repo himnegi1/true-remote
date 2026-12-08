@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-07T13:57:12Z",
+  "generated": "2026-12-08T14:44:09Z",
   "skills": [
     "golang",
     "c++"
@@ -7,52 +7,40 @@
   "count": 5,
   "jobs": [
     {
-      "title": "Senior Juju Software Engineer (Go)",
+      "title": "Staff Software Engineer for Identity Management (Go/Golang)",
       "company": "Canonical",
-      "location": "EMEA",
+      "location": "EMEA,  LATAM,  Canada,  USA",
       "jobType": "Full-time",
       "salary": "",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/159443-senior-juju-software-engineer-go",
+      "url": "https://jobicy.com/jobs/159594-staff-software-engineer-for-identity-management-go-golang",
       "reason": "",
       "tags": null,
-      "posted": "2026-12-07"
+      "posted": "2026-12-08"
     },
     {
-      "title": "C, Golang Software Engineer working on dqlite, a Raft extension for SQLite",
+      "title": "Senior Software Engineer - Python/Golang - Kubernetes",
       "company": "Canonical",
-      "location": "EMEA",
+      "location": "EMEA,  LATAM,  Canada,  USA",
       "jobType": "Full-time",
       "salary": "",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/150128-c-golang-software-engineer-working-on-dqlite-a-raft-extension-for-sqlite",
+      "url": "https://jobicy.com/jobs/159482-senior-software-engineer-python-golang-kubernetes",
       "reason": "",
       "tags": null,
-      "posted": "2026-12-07"
+      "posted": "2026-12-08"
     },
     {
-      "title": "Storage Platform Engineer",
-      "company": "Supabase",
-      "location": "Anywhere",
-      "jobType": "Full-time",
-      "salary": "",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/165132-storage-platform-engineer",
-      "reason": "",
-      "tags": null,
-      "posted": "2026-12-01"
-    },
-    {
-      "title": "AI Application Engineer, APJ",
-      "company": "Arize AI",
+      "title": "Senior Software Engineer, Remote Vehicle Assistance",
+      "company": "Motional",
       "location": "Singapore",
       "jobType": "Full-time",
       "salary": "",
       "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/165089-ai-application-engineer-apj",
+      "url": "https://jobicy.com/jobs/167883-senior-software-engineer-remote-vehicle-assistance",
       "reason": "",
       "tags": null,
-      "posted": "2026-11-30"
+      "posted": "2026-12-07"
     },
     {
       "title": "Software Engineer - Backend",
@@ -67,6 +55,20 @@
         "Engineering"
       ],
       "posted": "2026-11-24"
+    },
+    {
+      "title": "Storage Platform Engineer",
+      "company": "Supabase",
+      "location": "Remote, Global",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e/application",
+      "reason": "",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-19"
     }
   ]
 }
