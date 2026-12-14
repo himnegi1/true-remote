@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T18:08:38Z",
+  "generated": "2026-12-14T19:48:39Z",
   "skills": [
     "golang",
     "c++"
@@ -43,18 +43,6 @@
       "posted": "2026-12-13"
     },
     {
-      "title": "Senior Software Engineer, Remote Vehicle Assistance",
-      "company": "Motional",
-      "location": "Singapore",
-      "jobType": "Full-time",
-      "salary": "",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/167883-senior-software-engineer-remote-vehicle-assistance",
-      "reason": "",
-      "tags": null,
-      "posted": "2026-12-07"
-    },
-    {
       "title": "Software Engineer - Backend",
       "company": "Sardine",
       "location": "India",
@@ -67,6 +55,20 @@
         "Engineering"
       ],
       "posted": "2026-11-24"
+    },
+    {
+      "title": "Storage Platform Engineer",
+      "company": "Supabase",
+      "location": "Remote, Global",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e/application",
+      "reason": "",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-19"
     }
   ]
 }
