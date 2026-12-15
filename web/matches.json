@@ -1,35 +1,11 @@
 {
-  "generated": "2026-12-14T19:48:39Z",
+  "generated": "2026-12-15T23:34:00Z",
   "skills": [
     "golang",
     "c++"
   ],
   "count": 5,
   "jobs": [
-    {
-      "title": "Staff Software Engineer for Identity Management (Go/Golang)",
-      "company": "Canonical",
-      "location": "EMEA,  LATAM,  Canada,  USA",
-      "jobType": "Full-time",
-      "salary": "",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/159594-staff-software-engineer-for-identity-management-go-golang",
-      "reason": "",
-      "tags": null,
-      "posted": "2026-12-08"
-    },
-    {
-      "title": "Senior Software Engineer - Python/Golang - Kubernetes",
-      "company": "Canonical",
-      "location": "EMEA,  LATAM,  Canada,  USA",
-      "jobType": "Full-time",
-      "salary": "",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/159482-senior-software-engineer-python-golang-kubernetes",
-      "reason": "",
-      "tags": null,
-      "posted": "2026-12-08"
-    },
     {
       "title": "Principal Software Engineer - Remote Vehicle Assistance",
       "company": "Motional",
@@ -38,6 +14,30 @@
       "salary": "",
       "source": "Jobicy",
       "url": "https://jobicy.com/jobs/168721-principal-software-engineer-remote-vehicle-assistance",
+      "reason": "",
+      "tags": null,
+      "posted": "2026-12-13"
+    },
+    {
+      "title": "Go (Golang) Software Engineer, Developer Tooling and Containers",
+      "company": "Canonical",
+      "location": "APAC",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/150365-go-golang-software-engineer-developer-tooling-and-containers",
+      "reason": "",
+      "tags": null,
+      "posted": "2026-12-13"
+    },
+    {
+      "title": "Open Source Networking Software Engineer - ToR Switch / SmartNIC / DPU",
+      "company": "Canonical",
+      "location": "APAC,  LATAM,  Canada,  China,  USA",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/150360-open-source-networking-software-engineer-tor-switch-smartnic-dpu",
       "reason": "",
       "tags": null,
       "posted": "2026-12-13"
