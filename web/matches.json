@@ -1,11 +1,37 @@
 {
-  "generated": "2026-12-23T10:36:55Z",
+  "generated": "2026-12-24T10:45:55Z",
   "skills": [
     "golang",
     "c++"
   ],
-  "count": 2,
+  "count": 4,
   "jobs": [
+    {
+      "title": "Senior Staff Software Engineer (R14418)",
+      "company": "Oportun",
+      "location": "Asia",
+      "jobType": "",
+      "salary": "",
+      "source": "RemoteOK",
+      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
+      "reason": "",
+      "tags": null,
+      "posted": "2026-12-23"
+    },
+    {
+      "title": "Staff AI Software Engineer",
+      "company": "Matchmatch",
+      "location": "Remote",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Arbeitnow",
+      "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/remote-staff-ai-software-engineer-318607",
+      "reason": "",
+      "tags": [
+        "Software Development"
+      ],
+      "posted": "2026-12-24"
+    },
     {
       "title": "Software Engineer - Backend",
       "company": "Sardine",
