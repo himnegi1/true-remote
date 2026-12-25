@@ -1,11 +1,23 @@
 {
-  "generated": "2026-12-24T10:45:55Z",
+  "generated": "2026-12-25T10:54:49Z",
   "skills": [
     "golang",
     "c++"
   ],
-  "count": 4,
+  "count": 5,
   "jobs": [
+    {
+      "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
+      "company": "Canonical",
+      "location": "APAC,  EMEA",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
+      "reason": "",
+      "tags": null,
+      "posted": "2026-12-24"
+    },
     {
       "title": "Senior Staff Software Engineer (R14418)",
       "company": "Oportun",
@@ -19,18 +31,18 @@
       "posted": "2026-12-23"
     },
     {
-      "title": "Staff AI Software Engineer",
-      "company": "Matchmatch",
+      "title": "Senior Software Engineer, Database Reliability",
+      "company": "LangChain",
       "location": "Remote",
       "jobType": "Full-time",
       "salary": "",
       "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.com/jobs/companies/matchmatch/remote-staff-ai-software-engineer-318607",
+      "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-reliability-175150",
       "reason": "",
       "tags": [
-        "Software Development"
+        "Engineering"
       ],
-      "posted": "2026-12-24"
+      "posted": "2026-12-25"
     },
     {
       "title": "Software Engineer - Backend",
