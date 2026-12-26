@@ -1,11 +1,23 @@
 {
-  "generated": "2026-12-25T10:54:49Z",
+  "generated": "2026-12-26T10:26:29Z",
   "skills": [
     "golang",
     "c++"
   ],
   "count": 5,
   "jobs": [
+    {
+      "title": "Staff Software Engineer",
+      "company": "saas.group",
+      "location": "EMEA",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/171527-staff-software-engineer-25",
+      "reason": "",
+      "tags": null,
+      "posted": "2026-12-25"
+    },
     {
       "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
       "company": "Canonical",
@@ -31,17 +43,15 @@
       "posted": "2026-12-23"
     },
     {
-      "title": "Senior Software Engineer, Database Reliability",
-      "company": "LangChain",
-      "location": "Remote",
+      "title": "Engineering Manager- Ceph \u0026 Distributed Storage",
+      "company": "Canonical",
+      "location": "EMEA,  LATAM,  Canada,  USA",
       "jobType": "Full-time",
       "salary": "",
-      "source": "Arbeitnow",
-      "url": "https://www.arbeitnow.co.uk/jobs/companies/langchain/remote-senior-software-engineer-database-reliability-175150",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/171452-engineering-manager-ceph-distributed-storage-3",
       "reason": "",
-      "tags": [
-        "Engineering"
-      ],
+      "tags": null,
       "posted": "2026-12-25"
     },
     {
@@ -57,20 +67,6 @@
         "Engineering"
       ],
       "posted": "2026-11-24"
-    },
-    {
-      "title": "Storage Platform Engineer",
-      "company": "Supabase",
-      "location": "Remote, Global",
-      "jobType": "Full-time",
-      "salary": "",
-      "source": "Ashby",
-      "url": "https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e/application",
-      "reason": "",
-      "tags": [
-        "Engineering"
-      ],
-      "posted": "2026-11-19"
     }
   ]
 }
