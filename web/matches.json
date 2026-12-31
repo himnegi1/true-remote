@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-30T11:01:09Z",
+  "generated": "2026-12-31T11:22:54Z",
   "skills": [
     "golang",
     "c++"
@@ -43,6 +43,18 @@
       "posted": "2026-12-23"
     },
     {
+      "title": "AI Application Engineer, APJ",
+      "company": "Arize AI",
+      "location": "Singapore",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/173686-ai-application-engineer-apj-2",
+      "reason": "",
+      "tags": null,
+      "posted": "2026-12-31"
+    },
+    {
       "title": "Linux Software Engineer - Ubuntu for Next-Gen Silicon (multiple roles and seniority levels)",
       "company": "Canonical",
       "location": "APAC,  EMEA,  LATAM,  Canada,  USA",
@@ -53,20 +65,6 @@
       "reason": "",
       "tags": null,
       "posted": "2026-12-26"
-    },
-    {
-      "title": "Software Engineer - Backend",
-      "company": "Sardine",
-      "location": "India",
-      "jobType": "Full-time",
-      "salary": "",
-      "source": "Ashby",
-      "url": "https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704/application",
-      "reason": "",
-      "tags": [
-        "Engineering"
-      ],
-      "posted": "2026-11-24"
     }
   ]
 }
