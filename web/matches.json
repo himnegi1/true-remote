@@ -1,11 +1,23 @@
 {
-  "generated": "2026-12-31T11:22:54Z",
+  "generated": "2027-01-01T11:35:36Z",
   "skills": [
     "golang",
     "c++"
   ],
   "count": 5,
   "jobs": [
+    {
+      "title": "Golang Software Engineer, Commercial Systems",
+      "company": "Canonical",
+      "location": "EMEA",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Jobicy",
+      "url": "https://jobicy.com/jobs/173786-golang-software-engineer-commercial-systems-2",
+      "reason": "",
+      "tags": null,
+      "posted": "2026-12-31"
+    },
     {
       "title": "Staff Software Engineer",
       "company": "saas.group",
@@ -17,30 +29,6 @@
       "reason": "",
       "tags": null,
       "posted": "2026-12-25"
-    },
-    {
-      "title": "C++/Rust Graphics and Windowing System Software Engineer - Mir",
-      "company": "Canonical",
-      "location": "APAC,  EMEA",
-      "jobType": "Full-time",
-      "salary": "",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/171269-c-rust-graphics-and-windowing-system-software-engineer-mir-2",
-      "reason": "",
-      "tags": null,
-      "posted": "2026-12-24"
-    },
-    {
-      "title": "Senior Staff Software Engineer (R14418)",
-      "company": "Oportun",
-      "location": "Asia",
-      "jobType": "",
-      "salary": "",
-      "source": "RemoteOK",
-      "url": "https://remoteOK.com/remote-jobs/remote-senior-staff-software-engineer-r14418-oportun-1139447",
-      "reason": "",
-      "tags": null,
-      "posted": "2026-12-23"
     },
     {
       "title": "AI Application Engineer, APJ",
@@ -65,6 +53,20 @@
       "reason": "",
       "tags": null,
       "posted": "2026-12-26"
+    },
+    {
+      "title": "Software Engineer - Backend",
+      "company": "Sardine",
+      "location": "India",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/sardine/2524d206-42cb-4202-8d85-59e47c72d704/application",
+      "reason": "",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-24"
     }
   ]
 }
