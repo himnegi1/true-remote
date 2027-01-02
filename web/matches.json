@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T11:35:36Z",
+  "generated": "2027-01-02T10:40:35Z",
   "skills": [
     "golang",
     "c++"
@@ -17,18 +17,6 @@
       "reason": "",
       "tags": null,
       "posted": "2026-12-31"
-    },
-    {
-      "title": "Staff Software Engineer",
-      "company": "saas.group",
-      "location": "EMEA",
-      "jobType": "Full-time",
-      "salary": "",
-      "source": "Jobicy",
-      "url": "https://jobicy.com/jobs/171527-staff-software-engineer-25",
-      "reason": "",
-      "tags": null,
-      "posted": "2026-12-25"
     },
     {
       "title": "AI Application Engineer, APJ",
@@ -67,6 +55,20 @@
         "Engineering"
       ],
       "posted": "2026-11-24"
+    },
+    {
+      "title": "Storage Platform Engineer",
+      "company": "Supabase",
+      "location": "Remote, Global",
+      "jobType": "Full-time",
+      "salary": "",
+      "source": "Ashby",
+      "url": "https://jobs.ashbyhq.com/supabase/463d8cd7-3092-44eb-b80e-8d21008e569e/application",
+      "reason": "",
+      "tags": [
+        "Engineering"
+      ],
+      "posted": "2026-11-19"
     }
   ]
 }
